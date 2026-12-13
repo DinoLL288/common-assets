@@ -41,6 +41,15 @@ Functions read and write them through the GitHub contents API.
   (events + dated to-dos + unavailability, Perth times to UTC).
 - `code/functions/users.js` — the no-password accounts system: 9 tap-to-
   sign-in accounts with profile pictures, renames and per-account themes.
+- `code/functions/calendar.js` — the shared calendar: events with start
+  and end times, repeats (every 2/3/4 days, weekly, fortnightly, monthly,
+  yearly), and who added each event.
+- `code/functions/unavailability.js` — per-person unavailable days, shown
+  as 🚫 chips on the calendar.
+- `code/functions/stickers.js` — the sticker back end: place, move and
+  remove stickers anywhere on any page, clear a page, and import image
+  stickers (saved to `stickers/`, with the background cut out in the
+  browser first — see `code/js/stickers.js`).
 
 ## Using a file
 
