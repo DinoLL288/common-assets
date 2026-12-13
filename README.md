@@ -8,8 +8,8 @@ instead of copying them into every repo.
 | Folder | What's in it |
 | --- | --- |
 | `stickers/` | Image stickers anyone can drop onto a site (the imported ones from the group site, to start with) |
-| `avatars/` | Profile pictures |
-| `themes/` | Saved custom themes (one JSON file per theme) |
+| `avatars/` | Profile pictures (empty for now — add yours) |
+| `themes/` | Saved custom themes (one JSON file per theme — `example.json` shows the shape) |
 | `code/js/` | Reusable browser code — `dialog.js` is the custom popup (alert/confirm/prompt/choice) used on both sites |
 | `code/functions/` | Reusable Cloudflare Pages Functions code — the GitHub-JSON store helper and a copy-paste list endpoint |
 
