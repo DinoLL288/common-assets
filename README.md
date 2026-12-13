@@ -35,6 +35,11 @@ Functions read and write them through the GitHub contents API.
   🧘 Calm mode (keeps a random 35% visible).
 - `code/js/site-helpers.js` — the tiny bits every page needs: `$`, `esc`,
   the `api` fetch wrapper, and `formatWhen` ("5m ago").
+- `code/js/roster-scan.js` + `roster-scan-ui.js` — the work roster
+  scanner: reads a roster screenshot in the browser and pulls the shifts
+  out of it for the calendar. Everything happens on the device — the
+  screenshot is never uploaded or saved anywhere (`roster-scan.test.mjs`
+  is its test).
 - `code/functions/activity.js` — the "who did what" feed: reads the
   repo's commit history and keeps only things people did on the site.
 - `code/functions/calendar-feed.js` — the private .ics calendar feed
