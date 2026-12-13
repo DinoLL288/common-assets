@@ -1,0 +1,21 @@
+{
+  "name": "Iz's theme",
+  "by": "Iz",
+  "bg": "#edf8ff",
+  "bgDeep": "#dfe9f0",
+  "surface": "#ffffff",
+  "surfaceSoft": "#f6fcff",
+  "ink": "#1c3850",
+  "inkSoft": "#52697b",
+  "inkFaint": "#98a9b6",
+  "line": "#d7e5ee",
+  "lineStrong": "#96a8b7",
+  "accent": "#2c6e92",
+  "accentInk": "#2c6e92",
+  "accentSoft": "#dfe9ef",
+  "onAccent": "#ffffff",
+  "danger": "#a1443a",
+  "dangerSoft": "#e4e2e7",
+  "ok": "#2f7553",
+  "okSoft": "#d6e8ea"
+}

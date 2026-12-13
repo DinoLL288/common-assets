@@ -9,7 +9,7 @@ instead of copying them into every repo.
 | --- | --- |
 | `stickers/` | Image stickers anyone can drop onto a site (the imported ones from the group site, to start with) |
 | `avatars/` | Profile pictures (empty for now — add yours) |
-| `themes/` | Saved custom themes (one JSON file per theme — `example.json` shows the shape) |
+| `themes/` | Saved custom themes (one JSON file per theme — Luke's, Iz's and Alex's real ones from the group site) |
 | `code/js/` | Reusable browser code — `dialog.js` is the custom popup (alert/confirm/prompt/choice) used on both sites |
 | `code/functions/` | Reusable Cloudflare Pages Functions code — the GitHub-JSON store helper and a copy-paste list endpoint |
 
@@ -30,6 +30,17 @@ Functions read and write them through the GitHub contents API.
 - `code/js/dialog.js` — the custom popup both sites use instead of
   `window.prompt`. Include it with `<script src="dialog.js"></script>`,
   then call `siteDialog.alert/confirm/prompt/choice(...)`.
+- `code/js/stickers.js` — the whole sticker overlay: floating palette,
+  drag to move, resize, bin to delete, imported image stickers, and
+  🧘 Calm mode (keeps a random 35% visible).
+- `code/js/site-helpers.js` — the tiny bits every page needs: `$`, `esc`,
+  the `api` fetch wrapper, and `formatWhen` ("5m ago").
+- `code/functions/activity.js` — the "who did what" feed: reads the
+  repo's commit history and keeps only things people did on the site.
+- `code/functions/calendar-feed.js` — the private .ics calendar feed
+  (events + dated to-dos + unavailability, Perth times to UTC).
+- `code/functions/users.js` — the no-password accounts system: 9 tap-to-
+  sign-in accounts with profile pictures, renames and per-account themes.
 
 ## Using a file
 

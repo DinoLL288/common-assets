@@ -1,0 +1,21 @@
+{
+  "name": "Alex's theme",
+  "by": "Alex",
+  "bg": "#01c7fc",
+  "bgDeep": "#01bbed",
+  "surface": "#ffffff",
+  "surfaceSoft": "#80e3fe",
+  "ink": "#1c3850",
+  "inkSoft": "#52697b",
+  "inkFaint": "#2e93b5",
+  "line": "#d7e5ee",
+  "lineStrong": "#96a8b7",
+  "accent": "#000000",
+  "accentInk": "#000000",
+  "accentSoft": "#d9d9d9",
+  "onAccent": "#ffffff",
+  "danger": "#a1443a",
+  "dangerSoft": "#14b7e5",
+  "ok": "#2f7553",
+  "okSoft": "#07bde8"
+}
