@@ -8,7 +8,7 @@ instead of copying them into every repo.
 | Folder | What's in it |
 | --- | --- |
 | `stickers/` | Image stickers anyone can drop onto a site (the imported ones from the group site, to start with) |
-| `avatars/` | Profile pictures (empty for now — add yours) |
+| `avatars/` | Profile pictures (Luke's, Iz's, Alex's, Leo's, and a secret one) |
 | `themes/` | Saved custom themes (one JSON file per theme — Luke's, Iz's and Alex's real ones from the group site) |
 | `code/js/` | Reusable browser code — `dialog.js` is the custom popup (alert/confirm/prompt/choice) used on both sites |
 | `code/functions/` | Reusable Cloudflare Pages Functions code — the GitHub-JSON store helper and a copy-paste list endpoint |
